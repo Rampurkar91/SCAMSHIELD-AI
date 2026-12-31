@@ -1,8 +1,6 @@
 # ScamShield AI
 ### Intelligent UPI Fraud, Phishing & Cyber Threat Detection Platform
 
-**Live app:** https://scamshield-api-production-1e8d87b7.up.railway.app
-
 Cyber-safety application for **VibeX Codes — Track 3**, helping citizens, families and shopkeepers pause before acting on suspicious content.
 
 **Status: a working phased implementation, not completion of every feature in the master specification or a production-audited service.** Code, tests, migrations and deployment configuration are in this repository. See the [feature ledger](docs/PROGRESS.md) for exact implementation/verification status.
